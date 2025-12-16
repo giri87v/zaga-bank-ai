@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+kafka-python
+scikit-learn
+numpy
+pandas
+pydantic
